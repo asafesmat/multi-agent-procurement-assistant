@@ -6,7 +6,6 @@
 
 A multi-agent AI system that helps a company **search for products, compare prices and specifications from several web sources, and generate a professional procurement report** with a ranked recommendation.
 
-Add a screenshot of the report, then uncomment the next line:
 ![Report preview](Docs/report_preview_2.png)
 
 ---

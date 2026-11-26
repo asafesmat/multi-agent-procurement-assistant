@@ -1,0 +1,7 @@
+# Tested in Google Colab with CrewAI 1.15.45
+crewai
+crewai-tools
+tavily-python
+scrapegraph-py
+pandas
+pydantic
